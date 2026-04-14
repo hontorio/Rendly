@@ -7,6 +7,6 @@ export  const getCurrentUser = async () => {
     try {
         return await puter.auth.getUser();
     } catch {
-        return null
+        return null;
     }
 }
